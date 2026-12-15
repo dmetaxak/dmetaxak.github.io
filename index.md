@@ -24,14 +24,12 @@ Prior to joining Penn, I received my Ph.D. in [Computer Science][stanfordCS] at 
 ---
 
 ### PhD Students and Postdocs
-- [Emma Lurie][emma], Postdoctoral scholar
-- [Alejandra Regla-Vargas][alejandra], Postdoctoral scholar
+- [Shelly Yaxuan Yin][shelly], Postdoctoral scholar
 - [Stephanie Wang][steph], PhD candidate
 - [Ro Encarnación][ro], PhD student
 - [Mialy Rasetarinera][mialy], PhD student
 
-[emma]: http://emmalurie.github.io
-[alejandra]: https://alejandraregla.com
+[shelly]: https://shellyyin96.github.io/
 [ro]: http://roencarnacion.com
 [kat]: https://ek8terina.github.io/opossum_girlie/
 [steph]: https://steph-w.github.io
@@ -50,7 +48,6 @@ I also work closely with a number of other PhD students and postdocs (in additio
 [lena]: https://lenaarmstrong.github.io
 [kowe]: https://kadomak.github.io
 [victor]: https://victorojewale.github.io
-[hita]: https://hita-k.github.io
 [daniel]: https://www.danieljnoh.com
 
 
@@ -92,3 +89,12 @@ If you're a student (at Penn or elsewhere) with a question related to my teachin
 [cis412]: http://emoneil.github.io/cis3990/
 [cs347]: http://cs347.stanford.edu
 
+---
+
+### Group Alumni 
+
+- [Emma Lurie][emma], 2025-26 Postdoctoral scholar, now Asst. Professor at Barnard College
+- [Alejandra Regla-Vargas][alejandra], 2025-26 Postdoctoral scholar, now researcher at TikTok
+
+[emma]: http://emmalurie.github.io
+[alejandra]: https://alejandraregla.com
