@@ -3,9 +3,9 @@ layout: default
 title: Postdoc
 ---
 
-# Postdoctoral Scholar: Public Interest AI Audits
+# CALL CLOSED --- Postdoctoral Scholar: Public Interest AI Audits
 
-*Updated: 17 July 2026*
+*Updated: 15 Dec 2027*
 
 The University of Pennsylvania invites applications for a **2-year Postdoctoral Research Scholar position** in the School of Engineering’s Computer and Information Science Department, to start in Fall 2026/Winter 2026-27. The postdoctoral fellow will work on a Ford Foundation-funded project focused on **public interest audits of AI**. Audited systems could include automated decision systems, online platforms, generative AI systems, and others. Current core areas for the lab include dynamic and surveillance pricing systems; generative AI political and creative speech; ads and product recommendations from generative AI systems; and longitudinal audits in the context of elections, discrimination, and other socially and politically salient areas.
 
