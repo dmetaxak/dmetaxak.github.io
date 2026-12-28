@@ -26,7 +26,7 @@ Yes, there are always opportunities to contribute to research! Reach out to me o
 If you do email, mention that you've read this FAQ. I'm much more likely to read your communications if it's clear you've read mine.
 
 ### I'm a high school student who would like to work in your lab. Is that possible?
-I do not take students below the college level (in age _and_ educational experience) in our research. Thank you for your interest, and feel free to reach out in the future. This firm policy means I will delete any emails I get from high schoolers, since it's clear the ones who do email me have not bothered to read this.
+I do not take students below the college level (in age _and_ educational experience) in our research. Thank you for your interest, and feel free to reach out in the future. This firm policy means I will delete any emails I get from high schoolers, since it's clear the ones who do email me have not bothered to read this. I will, however, keep a record of that email, and it will impact my opinion of such students if we cross paths in the future.
 
 ### When is the best time to reach out if I'm interested in doing a summer PhD internship in your group? 
 Please reach out the winter (say, January or February) of the year you're interested in doing the internship. I get a lot of requests in May and June, at which point summer has already started (or is about to), projects have been planned, and the budget has been budgeted. 

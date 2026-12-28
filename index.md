@@ -54,7 +54,7 @@ I also work closely with a number of other PhD students and postdocs (in additio
 ---
 ### Penn and Prospective Student FAQs
 
-If you're a student (at Penn or elsewhere) with a question related to my teaching or research, please make sure to read [my FAQ][faq] before sending an email.
+If you're a student (at Penn or elsewhere) with a question related to my teaching or research, please make sure to read [my FAQ][faq] before sending an email. **Please note** that I screen emails from unknown senders for AI-generated text, and if yours is flagged I will not read or respond to it. 
 
 [faq]: /faq
 
