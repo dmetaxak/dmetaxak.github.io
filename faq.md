@@ -5,7 +5,10 @@ title: FAQ
 
 # DM's Frequently Asked Questions
 
-I don't have time to respond individually to every email I receive, but do receive many emails on the same topics --- so here's a page of frequently asked questions to spare your time and my inbox. Apologies in advance that I won't respond to emails answered by the below (but if your question isn't answered, do reach out!) 
+I don't have time to respond individually to every email I receive, but do receive many emails on the same topics --- so here's a page of frequently asked questions to spare your time and my inbox. Apologies in advance that I won't respond to emails answered by the below.
+
+## AI Policy
+Before emailing me, **please note** that I screen emails from unknown senders for AI-generated text, and if yours is flagged I will not read or respond to it. (But I will keep a copy of it, and it will impact my opinon of you if we cross paths in the future, for example if you apply for a PhD at my institution.)
 
 ## Research-related
 
